@@ -2,6 +2,8 @@ This is the basic setup for animated earrings, that use one bone to move a stati
 
 You can do much more than that, but its the easiest setup to get started.
 
+![Video](sim.mp4)
+
 # Content
 
 - HAVOK_CLOTH_EXPORT.md - Describes how to export the nif from .blend into the game to use
