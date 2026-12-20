@@ -1,14 +1,16 @@
-This is a basic setup for animated earrings that use one bone to move a static mesh.
+This repo contains a template (and short tutorial) how to create Havok-Enabled Earrings for Fallout4 with PyNifly.
 
-You can do much more than that, but it's the easiest setup to get started.
+This does not require Havok Content tools, and works with plain PyNifly. 
 
-[Video](sim.mp4)
+This repo contains a blender file with a ready-made setup, that you can experiment on an export to Fallout.
+
+Disclaimer: I'm not an expert on this topic, I'm just documenting some setups that worked for me, that I discovered via Trial and Error. Things might be suboptimal or even wrong, handle all information you find here with care.
 
 # Prerequisites
 
-- Blender 5.x with **PyNifly v30.4.0+** installed. You need this version or newer, otherwise BSClothExtraData will not work.
+- Blender 5.x with **PyNifly v30.4.0+** installed. You need this version or newer, otherwise BSClothExtraData will not work. Get it here: https://github.com/BadDogSkyrim/PyNifly/releases
 
-# How it Works
+# Earrings: How the Cloth Sim Works:
 
 Fallout 4 Havok Cloth does **not** simulate your high-poly visual mesh directly:
 
@@ -19,8 +21,10 @@ Fallout 4 Havok Cloth does **not** simulate your high-poly visual mesh directly:
 
 # Content
 
+- HavokCloth_Earrings_Template.blend - Blender project with the physics-powered Earring
+
 - [HAVOK_CLOTH_EXPORT.md](HAVOK_CLOTH_EXPORT.md) — Describes how to export the `.nif` from `.blend` for use in-game
-- [HAVOK_CLOTH_REBONE.md](HAVOK_CLOTH_REBONE.md) — How to move the sim to a different bone
+- [HAVOK_CLOTH_REBONE.md](HAVOK_CLOTH_REBONE.md) — How to move the sim to a different parent bone. HavokCloth_AlternativeBone_Template.blend contains the result of this process. 
 - [HAVOK_CLOTH_CUSTOM_PROPERTIES.md](HAVOK_CLOTH_CUSTOM_PROPERTIES.md) — Explanations for the most common properties and how to change them
 - [ExampleMod](ExampleMod) / [ExampleMod_Spriggit](ExampleMod_Spriggit) — Ready-to-install ESL-flagged example plugin and Spriggit YAML source
 
