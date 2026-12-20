@@ -1,0 +1,14 @@
+FormKey: 000802:HavokCloth_Earrings_Example.esp
+EditorID: HC_COBJ_Earrings
+Components:
+- Component: 01FABD:Fallout4.esm
+  Count: 1
+Description:
+  TargetLanguage: English
+  Value: ''
+CreatedObject: 000801:HavokCloth_Earrings_Example.esp
+WorkbenchKeyword: 102158:Fallout4.esm
+Categories:
+- 06980C:Fallout4.esm
+CreatedObjectCounts:
+- Count: 1

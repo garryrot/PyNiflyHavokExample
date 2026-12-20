@@ -2,7 +2,7 @@ This is the basic setup for animated earrings, that use one bone to move a stati
 
 You can do much more than that, but its the easiest setup to get started.
 
-![Video](sim.mp4)
+[Video](sim.mp4)
 
 # Content
 

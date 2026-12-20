@@ -1,0 +1,22 @@
+FormKey: 000800:HavokCloth_Earrings_Example.esp
+EditorID: HC_ARMA_Earrings
+BodyTemplate:
+  FirstPersonFlags:
+  - Unnamed56
+Race: 013746:Fallout4.esm
+Priority:
+  Male: 0
+  Female: 0
+WeightSliderEnabled:
+  Male: False
+  Female: False
+WorldModel:
+  Male:
+    File: HavokClothExample\Earrings_HavokCloth.nif
+  Female:
+    File: HavokClothExample\Earrings_HavokCloth.nif
+AdditionalRaces:
+- 0E8D09:Fallout4.esm
+- 0EAFB6:Fallout4.esm
+- 10BD65:Fallout4.esm
+BoneData: {}

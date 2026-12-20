@@ -1,0 +1,14 @@
+SpriggitSource:
+  PackageName: Spriggit.Yaml.Fallout4
+  Version: 0.40
+ModKey: HavokCloth_Earrings_Example.esp
+GameRelease: Fallout4
+ModHeader:
+  Flags:
+  - Small
+  Author: HavokCloth Example
+  Description: Example wearable earrings demonstrating native Fallout 4 Havok Cloth (BSClothExtraData) physics.
+  MasterReferences:
+  - Master: Fallout4.esm
+    FileSize: 0
+  INTV: 0x01000000

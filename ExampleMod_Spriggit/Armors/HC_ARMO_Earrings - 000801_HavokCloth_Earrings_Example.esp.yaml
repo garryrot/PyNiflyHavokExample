@@ -1,0 +1,32 @@
+FormKey: 000801:HavokCloth_Earrings_Example.esp
+EditorID: HC_ARMO_Earrings
+ObjectBounds:
+  First: -5, -4, 0
+  Second: 5, 5, 3
+PreviewTransform: 02BEF4:Fallout4.esm
+Name:
+  TargetLanguage: English
+  Value: Havok Cloth Hoop Earrings
+WorldModel:
+  Male:
+    Model:
+      File: Props\WeddingRing.nif
+  Female:
+    Model:
+      File: Props\WeddingRing.nif
+BipedBodyTemplate:
+  FirstPersonFlags:
+  - Unnamed56
+Race: 013746:Fallout4.esm
+Keywords:
+- 10C418:Fallout4.esm
+- 07820B:Fallout4.esm
+Description:
+  TargetLanguage: English
+  Value: Example hoop earrings with native Fallout 4 Havok Cloth physics.
+Armatures:
+- AddonIndex: 0
+  ArmorAddon: 000800:HavokCloth_Earrings_Example.esp
+Value: 25
+Weight: 0.1
+Unused: 0x000000
