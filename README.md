@@ -5,7 +5,8 @@ You can do much more than that, but its the easiest setup to get started.
 # Content
 
 - HAVOK_CLOTH_EXPORT.md - Describes how to export the nif from .blend into the game to use
-- HAVOK_CLOTH_REBONE.md - How to move the sim to a new/different bone
+- HAVOK_CLOTH_REBONE.md - How to move the sim to a different bone
+- HAVOK_CLOTH_CUSTOM_PROPERTIES.md - Some explanations for properties and how to change them
 
 # How it Works
 
@@ -15,6 +16,8 @@ Fallout 4 Havok Cloth does **not** simulate your high-poly visual mesh directly:
 2. Two pinned vertices form the **hinge axis**; one free vertex hangs below as the **pendulum weight**.
 3. Havok drives a custom **cloth bone** (`Cloth_*`) from that triangle.
 4. Your visual mesh is standard-skinned 100% to `Cloth_*`.
+
+![Bone and sim triangle setup](images/Bone-Setup.png)
 
 # Tips on AI-Usage
 

@@ -3,6 +3,8 @@
 
 To tweak the behavior of the physics, you can change the custom properties of the cloth meshes in the `BSClothExtraData`
 
+![Custom Properties panel on Cloth:EarringSim_L](images/cloth_extra_data.png)
+
 A few common tweaks:
 
 - Tweak `cloth_damping` if the movement is too fast or too slow/stiff.
